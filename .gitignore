@@ -37,4 +37,5 @@ build/
 .vscode/
 
 ### Mac OS ###
-.DS_Store*backup_*.sql
+.DS_Store
+*backup_*.sql
